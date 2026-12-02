@@ -22,7 +22,7 @@ Key facts:
 ## Site
 
 - [Home page](https://namustudio.com.br/): game description and support FAQ in all four languages (sections #pt, #en, #es, #ko)
-- [Privacy policy](https://namustudio.com.br/privacidade.html): data, ads, purchases and children, in all four languages
+- [Privacy policy](https://namustudio.com.br/privacidade.html): data, ads, usage statistics, purchases and children, in all four languages
 
 ## Languages
 
